@@ -8,4 +8,7 @@ This code was developed to analyse the load following capabilities of the BWRX30
 The system (shown below) is discretized into 11 nodes and 12 junctions. Each of the nodes were treated to have a single inlet and single outlet except for junction 12 (steam dome). This junction had a mixed phase entering, one gaseous phase leaving, and one liquid phase leaving (1 inlet, 2 outlets). A Newton method was utilized to converge in the time domain. 
 
 ### Equations
-The mass, energy, and momentum balance equations were solved in each cell for single phase or multiphase flow. This provided the thermal hydraulics calculations. A simple heat conduction model was solved to obtain the time lag between the fuel and the fluid. 
+The mass, energy, and momentum balance equations were solved in each cell for single phase or multiphase flow. This provided the thermal hydraulics calculations. A simple heat conduction model was solved to obtain the time lag between the fuel and the fluid. The single group, point kinetics equations were solved to obtain basic reactivity effects. 
+
+### Feedback
+Reactivity feedback comes from fuel temperature, moderator temperature, and fission poisons. 
